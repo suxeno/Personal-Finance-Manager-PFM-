@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5b45dd08-06d6-4a89-a30b-2e4095ef153a",
+    "name": "Transport",
+    "description": "Fuel and Public Transit",
+    "type": "EXPENSE"
+  },
+  {
+    "id": "3496b51d-f77e-4b5a-8f33-9b9a03cf5584",
+    "name": "Ride Hailing",
+    "description": "Side Job Income",
+    "type": "INCOME"
+  },
+  {
+    "id": "932b68f0-282f-4062-a063-28ef0507214c",
+    "name": "Salary",
+    "description": "Monthly Income",
+    "type": "INCOME"
+  },
+  {
+    "id": "38f25bf1-64c9-4ea1-8643-ebecfb262fe7",
+    "name": "Food",
+    "description": "Groceries and Dining",
+    "type": "EXPENSE"
+  },
+  {
+    "id": "84304ab6-6320-4de3-8252-6db10978e9e2",
+    "name": "Entertainment",
+    "description": "Movies, Games, etc.",
+    "type": "EXPENSE"
+  }
+]

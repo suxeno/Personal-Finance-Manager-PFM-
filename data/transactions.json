@@ -1,0 +1,54 @@
+[
+  {
+    "id": "47943c9f-be79-4767-ab14-9da9de90b2bc",
+    "amount": 2000000.0,
+    "date": "2026-01-01",
+    "description": "",
+    "category": {
+      "id": "932b68f0-282f-4062-a063-28ef0507214c",
+      "name": "Salary",
+      "description": "Monthly Income",
+      "type": "INCOME"
+    },
+    "type": "INCOME"
+  },
+  {
+    "id": "9b540689-696b-4c44-a8b7-9810164d1df4",
+    "amount": 20000.0,
+    "date": "2026-01-07",
+    "description": "",
+    "category": {
+      "id": "38f25bf1-64c9-4ea1-8643-ebecfb262fe7",
+      "name": "Food",
+      "description": "Groceries and Dining",
+      "type": "EXPENSE"
+    },
+    "type": "EXPENSE"
+  },
+  {
+    "id": "7ac8cbea-44d2-42c2-ae45-657c229e7ec3",
+    "amount": 2500000.0,
+    "date": "2026-01-07",
+    "description": "",
+    "category": {
+      "id": "84304ab6-6320-4de3-8252-6db10978e9e2",
+      "name": "Entertainment",
+      "description": "Movies, Games, etc.",
+      "type": "EXPENSE"
+    },
+    "type": "EXPENSE"
+  },
+  {
+    "id": "06ceeb75-ff45-4132-a47d-3d10d21a6409",
+    "amount": 100000.0,
+    "date": "2026-01-01",
+    "description": "",
+    "category": {
+      "id": "38f25bf1-64c9-4ea1-8643-ebecfb262fe7",
+      "name": "Food",
+      "description": "Groceries and Dining",
+      "type": "EXPENSE"
+    },
+    "type": "EXPENSE"
+  }
+]
